@@ -1,0 +1,148 @@
+[
+  {
+    "slug": "on-the-biology-of-a-large-language-model-7f357f",
+    "file": "on-the-biology-of-a-large-language-model-7f357f.md",
+    "title": "On the Biology of a Large Language Model",
+    "year": 2025,
+    "venue": "Transformer Circuits 웹 공개",
+    "tags": [
+      "llm",
+      "mechanistic-interpretability",
+      "circuit-tracing"
+    ],
+    "paper_url": "https://www.transformer-circuits.pub/2025/attribution-graphs/biology.html",
+    "aliases": [
+      "On the Biology of a Large Language Model 논문",
+      "논문/Anthropic/LLM/On the Biology of a Large Language Model 논문"
+    ],
+    "images": {},
+    "source_sha256": "78371aed33f6279015cd1a5628a1910bdbc3fd702e55269416dc115f7dd8b4fa"
+  },
+  {
+    "slug": "adam-a-method-for-stochastic-optimization-5a1e9c",
+    "file": "adam-a-method-for-stochastic-optimization-5a1e9c.md",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "year": 2015,
+    "venue": "ICLR",
+    "tags": [
+      "optimization",
+      "adam"
+    ],
+    "paper_url": "https://arxiv.org/abs/1412.6980",
+    "aliases": [
+      "Adam - A Method for Stochastic Optimization 논문",
+      "논문/레거시 논문/Adam - A Method for Stochastic Optimization 논문"
+    ],
+    "images": {
+      "Pasted image 20261027221622.png": "6ad667c0e5ded71f.png"
+    },
+    "source_sha256": "02e0c30f375aebc1c33cf0b5f394bd3a2c9070fc1cb95274e7189fb10229b5e8"
+  },
+  {
+    "slug": "deep-residual-learning-for-image-recognition-e0c8de",
+    "file": "deep-residual-learning-for-image-recognition-e0c8de.md",
+    "title": "Deep Residual Learning for Image Recognition",
+    "year": 2016,
+    "venue": "CVPR 2016",
+    "tags": [
+      "computer-vision",
+      "residual-learning"
+    ],
+    "paper_url": "https://arxiv.org/abs/1512.03385",
+    "aliases": [
+      "Deep Residual Learning for Image Recognition 논문",
+      "논문/레거시 논문/Deep Residual Learning for Image Recognition 논문"
+    ],
+    "images": {
+      "Pasted image 20261021224626.png": "c28851048d6370a3.png",
+      "Pasted image 20261021224916.png": "91c8890560aa4981.png",
+      "Pasted image 20261021225638.png": "7152587bee769ecf.png",
+      "Pasted image 20261021231001.png": "c681023187e610b2.png",
+      "Pasted image 20261021231254.png": "6c91436e89f4fe29.png"
+    },
+    "source_sha256": "477078ddc86e9342b9fa00a6bc93de734403d3b35f04f194a87d3f2ab3d71ec2"
+  },
+  {
+    "slug": "imagenet-classification-with-deep-convolutional-neural-networks-0010b6",
+    "file": "imagenet-classification-with-deep-convolutional-neural-networks-0010b6.md",
+    "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+    "year": 2012,
+    "venue": "Advances in Neural Information Processing Systems 25 (NIPS 2012)",
+    "tags": [
+      "computer-vision",
+      "cnn",
+      "image-classification"
+    ],
+    "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+    "aliases": [
+      "ImageNet Classification with Deep Convolutional Neural Networks 논문",
+      "논문/레거시 논문/ImageNet Classification with Deep Convolutional Neural Networks 논문"
+    ],
+    "images": {
+      "Pasted image 20261028142936.png": "6fb395ca9e5f5b3f.png",
+      "Pasted image 20261028143523.png": "3addb95b34491288.png",
+      "Pasted image 20261028145246.png": "cf925e802039ab29.png"
+    },
+    "source_sha256": "f181fbdeb6f463fc55dbb0ad38f3c490ae205edc89892e0351dfcab1aae761b0"
+  },
+  {
+    "slug": "prior-directions-separating-geometric-identification-from-behavioral-efficacy-in-visual-re-46f6a2",
+    "file": "prior-directions-separating-geometric-identification-from-behavioral-efficacy-in-visual-re-46f6a2.md",
+    "title": "Prior Directions: Separating Geometric Identification from Behavioral Efficacy in Visual Revision",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "tags": [
+      "vlm",
+      "representation-engineering",
+      "activation-steering",
+      "gui-grounding"
+    ],
+    "paper_url": "https://arxiv.org/abs/2607.26913",
+    "aliases": [
+      "Prior Directions 논문",
+      "논문/이외/VLM/Prior Directions 논문"
+    ],
+    "images": {},
+    "source_sha256": "52cbb227b2245de3185a47fbaabba7152385b7d49ae6bb36b138b12592736890"
+  },
+  {
+    "slug": "spd-faith-bench-diagnosing-and-improving-faithfulness-in-chain-of-thought-for-multimodal-l-6a705b",
+    "file": "spd-faith-bench-diagnosing-and-improving-faithfulness-in-chain-of-thought-for-multimodal-l-6a705b.md",
+    "title": "SPD-Faith Bench: Diagnosing and Improving Faithfulness in Chain-of-Thought for Multimodal Large Language Models",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "tags": [
+      "vlm",
+      "multimodal-reasoning",
+      "chain-of-thought",
+      "faithfulness",
+      "hallucination"
+    ],
+    "paper_url": "https://arxiv.org/html/2602.07833v1",
+    "aliases": [
+      "SPD-Faith Bench 논문",
+      "논문/이외/VLM/SPD-Faith Bench 논문"
+    ],
+    "images": {},
+    "source_sha256": "47c83a19e9bbdef2e44d2cf6a15c75255ca469bb3c553f507e5896efed328f6a"
+  },
+  {
+    "slug": "reveal-and-click-a-benchmark-for-vlm-agents-under-hidden-gui-targets-65c70a",
+    "file": "reveal-and-click-a-benchmark-for-vlm-agents-under-hidden-gui-targets-65c70a.md",
+    "title": "Reveal-and-Click: A Benchmark for VLM Agents under Hidden GUI Targets",
+    "year": 2026,
+    "venue": "2nd Workshop on Compositional Learning: Safety, Interpretability, and Agents at ICML 2026",
+    "tags": [
+      "vlm",
+      "gui-agent",
+      "benchmark"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=zdfed8pwuk",
+    "aliases": [
+      "Reveal-and-Click 논문",
+      "논문/카이스트/AMI LAB/VLM/Reveal-and-Click 논문"
+    ],
+    "images": {},
+    "source_sha256": "ea0de704d0814a9d104711075589492ebc33cbad5179324f201b07c3cecb246e"
+  }
+]
