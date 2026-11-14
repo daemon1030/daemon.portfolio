@@ -17,11 +17,11 @@ export const projects = [
     slug: 'corporate-card', title: 'Corporate Card Misuse Detection', date: '2026.10 — Present',
     context: 'SKALA · In progress', tags: ['LLM Agents', 'Rule-based Screening', 'Evaluation'],
     github: 'https://github.com/skala-group-6/royal-inspector/tree/minkyojung/corporate-card-audit-analysis',
-    summary: 'Combining explicit rules and LLM-based policy interpretation to assess corporate card transactions.',
+    summary: 'Designing detection criteria and workflows that combine explicit rules with LLM-based policy interpretation.',
     sections: [
-      { title: 'The problem', paragraphs: ['Corporate card policies contain both clear rules and conditions that require contextual judgment. This project explores how to combine deterministic screening with language model interpretation while keeping the assessment process controllable and easier to maintain.'] },
-      { title: 'What I’m working on', items: ['Developing a pipeline that combines rule-based checks with LLM-based interpretation of policy conditions.', 'Structuring policy assessment so that changes to policy can be reflected and reviewed more easily.', 'Designing an evaluation using real transaction data, with recall, specificity, and false-negative rate as key measures.'] },
-      { title: 'Current focus', paragraphs: ['The project is ongoing. A central evaluation question is how often misuse is incorrectly classified as legitimate. I am treating this as a system reliability problem, with particular attention to making missed cases visible during evaluation.'] }
+      { title: 'The problem', paragraphs: ['Corporate card policies contain both clear rules and conditions that require contextual judgment. The project explores how rule-based screening and language model interpretation can work together to identify potential misuse.'] },
+      { title: 'My role', items: ['Designing the detection criteria and assessment workflow: deciding what to check and how to identify transactions that may violate policy.', 'Considering which policy conditions can be checked with explicit rules and which require LLM-based interpretation of context.', 'Planning an evaluation using transaction data, with recall, specificity, and false-negative rate as measures of detection quality.'] },
+      { title: 'Current focus', paragraphs: ['My current work centers on the detection design. I am examining how policy conditions should translate into checks and how their results should inform an assessment.', 'A key evaluation question is how often misuse is incorrectly classified as legitimate. The planned evaluation will examine these missed cases alongside legitimate transactions flagged as suspicious; detection performance has not yet been established.'] }
     ]
   },
   {
@@ -38,9 +38,11 @@ export const projects = [
   {
     slug: 'nanochat', title: 'Language Model Pretraining & SFT with nanoChat', date: '2026.09 — Present',
     context: 'Independent study · In progress', tags: ['nanoChat', 'Pretraining', 'Supervised Fine-tuning'],
-    summary: 'Reproducing language model pretraining and supervised fine-tuning on a Mac mini with 32 GB of memory.',
+    summary: 'Running language model pretraining and supervised fine-tuning on a Mac mini with 32 GB of memory.',
     sections: [
-      { title: 'Overview', paragraphs: ['I am using nanoChat to study the full language model training workflow, from pretraining to supervised fine-tuning and evaluation. I adapted training settings to local memory constraints and ran training and evaluation to connect architecture and optimization concepts with practical behavior.', 'The work is ongoing, with a focus on understanding memory requirements and comparing training configurations within a limited hardware budget.'] }
+      { title: 'Why this project', paragraphs: ['I wanted to understand how a language model is trained by working through the process myself. Using nanoChat on a Mac mini with 32 GB of memory, I adjusted the training configuration to fit the local environment and ran pretraining and supervised fine-tuning.'] },
+      { title: 'What I have done', items: ['Set up a Mac-based environment for running nanoChat.', 'Adjusted training settings within the available memory budget and carried out pretraining and supervised fine-tuning.', 'Ran evaluation as part of the training workflow to connect the training process with the resulting model behavior.'] },
+      { title: 'Questions to explore', paragraphs: ['Working within a limited memory budget led me to ask how architecture choices affect the cost of training and the quality of the resulting model. I would like to explore changes to activation functions, normalization, and attention, and compare their effects on memory use, learning progress, and final performance.', 'I am also interested in whether an architecture that performs well during pretraining retains its advantages during subsequent fine-tuning. This is a question for future experiments. So far, the project has focused on running the training workflow; controlled architecture comparisons remain a next step.'] }
     ]
   },
   {
